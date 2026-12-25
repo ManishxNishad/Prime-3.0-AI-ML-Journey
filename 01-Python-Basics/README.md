@@ -1,2 +1,2 @@
-# 01 - Python Basics
+# 01-Python-Fundamentals
 Practice notebooks and notes for Python fundamentals.
